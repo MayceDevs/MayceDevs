@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi There👋 
 
-<!--
-**MayceDevs/MayceDevs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Mayce, a dveloper focused on building clean, scalable software systems.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About
+I’m focused on software engineering and full-stack development, building practical systems that solve real problems.
+I enjoy working across both frontend and backend, especially in data-driven applications and structured system design.
+
+---
+
+## Current Focus
+- Building a full-stack Inventory Management System  
+- Improving backend integration  
+- Strengthening Git workflows and collaboration  
+- Learning scalable system design  
+
+---
+
+## Interests
+- Full-Stack Development  
+- Backend Systems  
+- Databases  
+- Software Architecture  
+- Clean, maintainable code  
+
+---
+
+## Tech Stack
+- Python  
+- Java  
+- JavaScript  
+- Django  
+- SQL  
+- Git & GitHub  
+- Tkinter  
+
+---
+
+## Goals
+Build reliable, scalable, and maintainable software systems.
